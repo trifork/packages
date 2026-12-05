@@ -20,7 +20,7 @@
           "value" : "hq@HL7.org"
         }]
     }],
-  "description" : "Mapping from the International Classification of Primary Care, second edition (ICPC-2e), English (international) version 7.0 to ICD-10, as given in the ICD-10 rubric of the ClaML file ICPC-2e-v7.0.xml in the ICPC-2e-v7.0.zip download at [ICPC-2e English version](https://www.helsedirektoratet.no/digitalisering-og-e-helse/helsefaglige-kodeverk/icpc/icpc-2e--english-version). Previously carried as the 'icd10' property of the ICPC-2 CodeSystem. The source lists the ICD-10 codes for each ICPC-2e code without stating how they relate, so every mapping is 'related-to'. A source code typically maps to several ICD-10 codes, and the order of the source is kept. A few source values contained punctuation typos (for example 'Z91.7: Z91.8' and trailing ';'), which were corrected, and a repeated range under S19 was listed once. Only the 686 symptom and diagnosis codes have mappings; chapters and process codes have none.",
+  "description" : "Mapping from the International Classification of Primary Care, second edition (ICPC-2e), English (international) version 7.0 to ICD-10, as given in the ICD-10 rubric of the ClaML file ICPC-2e-v7.0.xml in the ICPC-2e-v7.0.zip download at [ICPC-2e English version](https://www.helsedirektoratet.no/digitalisering-og-e-helse/helsefaglige-kodeverk/icpc/icpc-2e--english-version). Previously carried as the 'icd10' property of the ICPC-2 CodeSystem. The source lists the ICD-10 codes for each ICPC-2e code without stating how they relate, so every mapping is 'related-to'. A source code typically maps to several ICD-10 codes, and the order of the source is kept. A few source values contained punctuation typos (for example 'Z91.7: Z91.8' and trailing ';'), which were corrected, and a repeated range under S19 was listed once, and the target 'P95.0' under A95, which has no subcodes in ICD-10, was corrected to 'P95', and the target 'G23.5' under N99, which does not exist in ICD-10, was corrected to 'G23'. Only the 686 symptom and diagnosis codes have mappings; chapters and process codes have none.",
   "copyright" : "ICPC-2 is copyright WONCA (World Organization of Family Doctors). Use and redistribution of this content are subject to the WONCA [ICPC-2e policy on copyright, licensing and translations](http://www.ph3c.org/4daction/w3_CatVisu/en/rules-%26-ethics.html?wCatIDAdmin=1101); this resource grants no additional rights. The containing package's CC0 license does not override these source rights or licensing terms.",
   "group" : [{
       "source" : "http://hl7.org/fhir/sid/icpc-2",
@@ -9802,8 +9802,9 @@
           "code" : "A95",
           "display" : "Perinatal mortality",
           "target" : [{
-              "code" : "P95.0",
-              "relationship" : "related-to"
+              "code" : "P95",
+              "relationship" : "related-to",
+              "display" : "Fetal death of unspecified cause"
             },
             {
               "code" : "R95",
@@ -31241,8 +31242,9 @@
               "relationship" : "related-to"
             },
             {
-              "code" : "G23.5",
-              "relationship" : "related-to"
+              "code" : "G23",
+              "relationship" : "related-to",
+              "display" : "Other degenerative diseases of basal ganglia"
             },
             {
               "code" : "G23.8",
